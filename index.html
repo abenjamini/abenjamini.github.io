@@ -549,7 +549,7 @@ html[dir="rtl"] .bdg .p{font-family:var(--body)}
       <div class="card rv" style="margin-top:16px">
         <div class="mono" style="color:var(--coral); margin-bottom:12px" data-i18n="now.h">Latest</div>
         <p style="font-size:14.6px; color:var(--muted); margin-bottom:10px" data-i18n="now.p">Graduated in December 2026 with a Master's thesis on MedEnd, a safe-by-design clinical intake assistant that turns a patient's own account of their symptoms into a note a clinician can use.</p>
-        <a class="btn sec" style="padding:9px 16px; font-size:13px" href="https://medend.vercel.app" target="_blank" rel="noopener">medend.vercel.app →</a>
+        <a class="btn sec" style="padding:9px 16px; font-size:13px" href="https://medend.net" target="_blank" rel="noopener">medend.net →</a>
       </div>
     </div>
   </div>
@@ -730,12 +730,12 @@ const EXP=[
            "Built LLM-based health and support applications with tool use, retrieval, long-term memory and code-level safety screens (OpenAI, Gemini, Groq, pgvector)",
            "Deployed healthcare web applications on cloud platforms (Vercel, Railway, Render, Supabase)",
            "Built database solutions with PostgreSQL/Neon and MongoDB Atlas using Prisma ORM",
-           "Implemented workflow automation and system integrations with Node-RED, the groundwork for later agent orchestration"],
+           "Built workflow automations and system integrations in n8n, laying the groundwork for later agent orchestration"],
        fa:["تأسیس و مدیریت یک شرکت فناوری اطلاعات و راهکارهای دیجیتال با تمرکز بر حوزهٔ سلامت",
            "ساخت اپلیکیشن‌های سلامت و پشتیبانی مبتنی بر مدل‌های زبانی با فراخوانی ابزار، بازیابی، حافظهٔ بلندمدت و غربال ایمنی در سطح کد (OpenAI، Gemini، Groq، pgvector)",
            "استقرار اپلیکیشن‌های وب سلامت روی بسترهای ابری (Vercel، Railway، Render، Supabase)",
            "طراحی راهکارهای پایگاه‌داده با PostgreSQL/Neon و MongoDB Atlas به کمک Prisma ORM",
-           "پیاده‌سازی خودکارسازی گردش‌کار و یکپارچه‌سازی سامانه‌ها با Node-RED، زمینه‌ساز هماهنگ‌سازی عامل‌ها در کارهای بعدی"]}},
+           "ساخت اتوماسیون‌های گردش‌کار و یکپارچه‌سازی سامانه‌ها در n8n، زمینه‌ساز هماهنگ‌سازی عامل‌ها در کارهای بعدی"]}},
  {role:{en:"Healthcare IT Specialist",fa:"کارشناس فناوری اطلاعات سلامت"},
   org:{en:"Exir Pharmaceuticals",fa:"داروسازی اکسیر"}, place:{en:"Tehran, Iran",fa:"تهران، ایران"}, when:"2019 — 2021",
   pts:{en:["Supported healthcare IT systems and digital tools in pharmaceutical environments",
@@ -799,7 +799,7 @@ const COURSES=[
 const SKILLS=[
  {h:{en:"Agentic AI",fa:"هوش مصنوعی عامل‌محور"},items:[{en:"LLM orchestration and tool calling",fa:"هماهنگ‌سازی مدل زبانی و فراخوانی ابزار"},{en:"Long-term agent memory",fa:"حافظهٔ بلندمدت عامل"},{en:"Retrieval with pgvector",fa:"بازیابی با pgvector"},{en:"Multi-step pipelines",fa:"خط پردازش چندمرحله‌ای"},{en:"Guardrails in code",fa:"گاردریل در سطح کد"},{en:"Prompt-injection defence",fa:"دفاع در برابر تزریق پرامپت"},{en:"Safety test suites",fa:"مجموعه آزمون ایمنی"},{en:"Streaming responses",fa:"پاسخ جریانی"},"OpenAI · Gemini · Groq · Claude"]},
  {h:{en:"Clinical systems and safety",fa:"سامانه‌های بالینی و ایمنی"},items:["HIS","EHR","HL7",{en:"Clinical workflow",fa:"گردش‌کار بالینی"},{en:"Safety and quality management in health care",fa:"مدیریت ایمنی و کیفیت در سلامت"},{en:"GDPR and data minimisation",fa:"GDPR و حداقل‌سازی داده"},{en:"Medical device IT support",fa:"پشتیبانی فنی تجهیزات پزشکی"},{en:"Hospital IT support",fa:"پشتیبانی IT بیمارستان"}]},
- {h:{en:"Build and operate",fa:"ساخت و بهره‌برداری"},items:["Next.js · TypeScript","Python","FastAPI","PostgreSQL · Neon","Prisma ORM","MongoDB","Node-RED","Vercel · Railway · Render","Supabase",{en:"System installation and troubleshooting",fa:"نصب سامانه و عیب‌یابی"}]},
+ {h:{en:"Build and operate",fa:"ساخت و بهره‌برداری"},items:["Next.js · TypeScript","Python","FastAPI","PostgreSQL · Neon","Prisma ORM","MongoDB","n8n","Vercel · Railway · Render","Supabase",{en:"System installation and troubleshooting",fa:"نصب سامانه و عیب‌یابی"}]},
  {h:{en:"Product and governance",fa:"محصول و حاکمیت"},items:[{en:"Digital health solutions",fa:"راهکارهای سلامت دیجیتال"},{en:"Digital service design",fa:"طراحی خدمات دیجیتال"},{en:"Health economics",fa:"اقتصاد سلامت"},{en:"Data analytics",fa:"تحلیل داده"},{en:"Technical documentation",fa:"مستندسازی فنی"},{en:"Quality and compliance",fa:"کیفیت و انطباق"}]}
 ];
 
@@ -831,7 +831,7 @@ const PROJ=[
      fa:"دستیار سلامت مبتنی بر هوش مصنوعی که روایت خودِ بیمار از علائمش را به یادداشتی ساختارمند و قابل‌استفاده برای پزشک تبدیل می‌کند. یک لایهٔ غربال‌گر قطعی در سمت سرور، زبان بحران و اورژانس را پیش از هر تماس با مدل شناسایی و متوقف می‌کند و روی هر صفحهٔ هوش مصنوعی، سلب مسئولیت غیرتشخیصی دیده می‌شود؛ ایمنی در کد اعمال شده است، نه در پرامپت. این پروژه شامل توکن نشست هش‌شده، سخت‌سازی CSRF و هدرها، نقاط پایانی خروجی و حذف داده مطابق GDPR، حصارکشی دادهٔ کاربر در برابر تزریق پرامپت، و مجموعه آزمون ایمنی است که در هر اجرای تست بررسی می‌شود. موضوع پایان‌نامهٔ کارشناسی ارشد من در دانشگاه علوم کاربردی متروپولیا بود که در دسامبر ۲۰۲۶ به پایان رسید."},
   s:"Next.js 14 · TypeScript · Prisma · Neon Postgres · OpenAI · Upstash Redis",
   k:{en:"Guardrails in code · Clinician handoff",fa:"گاردریل در کد · تحویل به پزشک"},
-  l:"https://medend.vercel.app"},
+  l:"https://medend.net"},
 
  {c:"ai",n:{en:"Khorshid — Personal AI Agent with Memory",fa:"خورشید — عامل شخصی هوش مصنوعی با حافظه"},
   f:{en:["A message arrives, or the agent decides to reach out itself","Relevant memories are recalled, ranked by importance, confidence and age","The agent plans the task and calls the tools it needs","It replies in the active mode: companion, focus, presentation or interview","Useful new facts are written back; stale ones fade on a 45-day half-life"],
@@ -940,7 +940,7 @@ const PROJ=[
  {c:"platform",n:{en:"WEOMEO — Infrastructure Modernisation",fa:"WEOMEO — نوسازی زیرساخت"},
   b:{en:"A migration moving an existing healthcare web platform onto modern cloud infrastructure, with the goal of better stability, a stronger security posture and predictable performance. The work involved rebuilding deployment pipelines, revisiting architecture decisions that had accumulated over time, and doing it without an outage window that clinical users would notice. It delivered practical DevOps experience of the kind that only comes from migrating something already in use.",
      fa:"پروژهٔ انتقال یک پلتفرم وب سلامت موجود به زیرساخت ابری مدرن، با هدف پایداری بهتر، وضعیت امنیتی قوی‌تر و کارایی قابل‌پیش‌بینی. کار شامل بازسازی خطوط استقرار، بازنگری تصمیم‌های معماری انباشته‌شده در طول زمان، و انجام همهٔ این‌ها بدون قطعی محسوس برای کاربران بالینی بود. حاصل آن، تجربهٔ عملی DevOps از جنسی است که فقط از مهاجرت‌دادن چیزی که همین حالا در حال استفاده است به دست می‌آید."},
-  s:"Vercel · Railway · Render · Supabase · Node-RED · PostgreSQL",
+  s:"Vercel · Railway · Render · Supabase · n8n · PostgreSQL",
   k:{en:"Zero-downtime migration · DevOps",fa:"مهاجرت بدون قطعی · DevOps"}},
 
  {c:"platform",n:{en:"Sib Iran — Localised Digital Services",fa:"سیب ایران — خدمات دیجیتال بومی"},
@@ -1046,7 +1046,7 @@ const PUBS=[
   {t:"Intelligent Control of Type-1 Diabetes Based on the AMM Model Using Intelligent Approaches",v:"MSc thesis, Amirkabir University of Technology — Biomedical Engineering, Medical IT Management. Supervisor: Dr Shahram Tofighi; advisor: Dr Shirin Ayani. March 2015 · Persian"},
   {t:"A Comparison of Clinical Governance Pillars Before and After the Implementation of the Health Transformation Plan at Peymanieh Hospital, Jahrom",v:"MSc thesis, Amirkabir University of Technology — Biomedical Engineering, Medical IT Management. Supervisor & advisor: Dr Ahmad Shafaeizadeh. September 2015 · Persian"},
   {t:"Health Literacy and Self-care of Viewers: An Analysis of Contemporary Scientific Insights Shared on the Instagram Page of the Day System Research Centre",v:"MBA thesis, Metropolia University of Applied Sciences — Health Business Management, Helsinki. Instructor: Eija Metsälä, PhD. October 2024 · English"},
-  {t:"Towards Safer Patient Preparation: A Design-Science Evaluation of an AI Health Assistant",v:"MSc thesis, Metropolia University of Applied Sciences — Smart Industry, Myyrmäki Campus. December 2026 · English",l:"https://medend.vercel.app"}
+  {t:"Towards Safer Patient Preparation: A Design-Science Evaluation of an AI Health Assistant",v:"MSc thesis, Metropolia University of Applied Sciences — Smart Industry, Myyrmäki Campus. December 2026 · English",l:"https://medend.net"}
  ]},
  {id:"prog",h:{en:"In progress / under review",fa:"در دست انجام / در حال داوری"},items:[
   {t:"The Relationship between Leadership Empowerment Behavior, Work Interaction and Turnover Intention in the University of Medical Sciences of Jahrom, Fars, Iran"},
