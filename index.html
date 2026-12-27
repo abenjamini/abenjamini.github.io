@@ -489,7 +489,7 @@ html[dir="rtl"] .bdg .p{font-family:var(--body)}
         <div class="meta-row mono">
           <span>◈ <span data-i18n="hero.loc">Helsinki, Finland</span></span>
           <span>◈ <span data-i18n="hero.langs">EN · FI · FA</span></span>
-          <span>◈ <span data-i18n="hero.status">Master's in Smart Industry, ongoing</span></span>
+          <span>◈ <span data-i18n="hero.status">Master of Engineering, Smart Industry · graduated December 2026</span></span>
         </div>
         <div class="cta">
           <a class="btn pri" href="#approach"><span data-i18n="hero.cta1">Try the intake demo</span> →</a>
@@ -526,7 +526,7 @@ html[dir="rtl"] .bdg .p{font-family:var(--body)}
     <div class="about-grid">
       <div class="card rv">
         <p data-i18n="ab.p1">I design LLM systems that take actions in health settings: screening what a patient writes, structuring it, remembering context and handing it to a clinician. The safety rules live in code, where they can be tested, rather than in prompts, where they can be talked around.</p>
-        <p data-i18n="ab.p2">The clinical side came first. Ten years in hospital, pharmaceutical and clinical IT, supporting HIS/EHR systems and the people who use them, taught me where software meets patient safety. Degrees in biomedical engineering and health business management; currently completing a Master's in Smart Industry.</p>
+        <p data-i18n="ab.p2">The clinical side came first. Ten years in hospital, pharmaceutical and clinical IT, supporting HIS/EHR systems and the people who use them, taught me where software meets patient safety. Degrees in biomedical engineering, health business management and smart industry (Master of Engineering, completed December 2026).</p>
         <p data-i18n="ab.p3" style="margin-bottom:0">Alongside practice, an active research record: 25 peer-reviewed journal articles, 10 conference papers, 25 books and four Master's theses, spanning biomedical control systems, health information systems and organisational studies — alongside 23 software projects, most of them built end to end.</p>
         <div class="langbars">
           <div class="langbar"><small><span data-i18n="lg.en">English</span><span class="mono" data-i18n="lg.enl">Advanced</span></small><i><b data-w="90"></b></i></div>
@@ -547,8 +547,8 @@ html[dir="rtl"] .bdg .p{font-family:var(--body)}
         </dl>
       </div>
       <div class="card rv" style="margin-top:16px">
-        <div class="mono" style="color:var(--coral); margin-bottom:12px" data-i18n="now.h">Currently</div>
-        <p style="font-size:14.6px; color:var(--muted); margin-bottom:10px" data-i18n="now.p">Writing a Master's thesis on MedEnd, a safe-by-design clinical intake assistant that turns a patient's own account of their symptoms into a note a clinician can use.</p>
+        <div class="mono" style="color:var(--coral); margin-bottom:12px" data-i18n="now.h">Latest</div>
+        <p style="font-size:14.6px; color:var(--muted); margin-bottom:10px" data-i18n="now.p">Graduated in December 2026 with a Master's thesis on MedEnd, a safe-by-design clinical intake assistant that turns a patient's own account of their symptoms into a note a clinician can use.</p>
         <a class="btn sec" style="padding:9px 16px; font-size:13px" href="https://medend.vercel.app" target="_blank" rel="noopener">medend.vercel.app →</a>
       </div>
     </div>
@@ -751,7 +751,7 @@ const EXP=[
 ];
 
 const EDU=[
- {d:{en:"Master's · in progress",fa:"کارشناسی ارشد · در حال تحصیل"},t:{en:"Smart Industry",fa:"صنعت هوشمند"},s:{en:"Metropolia University of Applied Sciences, Finland",fa:"دانشگاه علوم کاربردی متروپولیا، فنلاند"},y:{en:"2026 – 2027 · 39 of 60 ECTS completed",fa:"۲۰۲۶ تا ۲۰۲۷ · ۳۹ از ۶۰ واحد گذرانده شده"},n:1},
+ {d:{en:"Master of Engineering",fa:"کارشناسی ارشد مهندسی"},t:{en:"Smart Industry",fa:"صنعت هوشمند"},s:{en:"Metropolia University of Applied Sciences, Finland",fa:"دانشگاه علوم کاربردی متروپولیا، فنلاند"},y:{en:"Graduated December 2026 · 60 ECTS",fa:"فارغ‌التحصیل دسامبر ۲۰۲۶ · ۶۰ واحد ECTS"}},
  {d:{en:"Master of Engineering",fa:"کارشناسی ارشد مهندسی"},t:{en:"Health Business Management",fa:"مدیریت کسب‌وکار سلامت"},s:{en:"Metropolia University of Applied Sciences, Finland",fa:"دانشگاه علوم کاربردی متروپولیا، فنلاند"},y:{en:"Graduated December 2024 · 60 ECTS",fa:"فارغ‌التحصیل دسامبر ۲۰۲۴ · ۶۰ واحد ECTS"}},
  {d:{en:"MSc",fa:"کارشناسی ارشد"},t:{en:"Biomedical Engineering — Medical Information & Technology Management",fa:"مهندسی پزشکی — مدیریت فناوری اطلاعات پزشکی"},s:{en:"Amirkabir University of Technology (Tehran Polytechnic), Iran",fa:"دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران)، ایران"},y:{en:"Graduated September 2015",fa:"فارغ‌التحصیل شهریور ۱۳۹۴"}},
  {d:{en:"BSc",fa:"کارشناسی"},t:{en:"Electrical Engineering — Telecommunications",fa:"مهندسی برق — مخابرات"},s:{en:"Islamic Azad University, Gonabad Branch, Iran",fa:"دانشگاه آزاد اسلامی، واحد گناباد، ایران"},y:{en:"Graduated November 2008 · 153 credits",fa:"فارغ‌التحصیل آبان ۱۳۸۷ · ۱۵۳ واحد"}}
@@ -760,14 +760,15 @@ const EDU=[
 /* Courses passed, per degree. No grades. Groups marked gen:true are shown in the Persian version only. */
 const C=(en,fa)=>({en,fa});
 const COURSES=[
- {id:"si",tab:C("Smart Industry","صنعت هوشمند"),sub:C("Metropolia · in progress","متروپولیا · در حال تحصیل"),
-  sum:C("Courses completed so far: 39 of 60 ECTS. Studies continue to 2027.","دروس گذرانده‌شده تا امروز: ۳۹ از ۶۰ واحد ECTS. تحصیل تا ۲۰۲۷ ادامه دارد."),
+ {id:"si",tab:C("Smart Industry","صنعت هوشمند"),sub:C("Metropolia · 2026","متروپولیا · ۲۰۲۶"),
+  sum:C("Master of Engineering, 60 ECTS, taught in English. 83 ECTS completed.","کارشناسی ارشد مهندسی، ۶۰ واحد ECTS، به زبان انگلیسی. ۸۳ واحد گذرانده شده."),
   groups:[
-   {h:C("Advanced professional studies","دروس تخصصی پیشرفته"),items:[C("Cloud Technologies","فناوری‌های ابری"),C("Data Analytics and Optimization","تحلیل داده و بهینه‌سازی")]},
-   {h:C("Artificial intelligence and programming","هوش مصنوعی و برنامه‌نویسی"),items:[C("Introduction to Artificial Intelligence","مقدمه‌ای بر هوش مصنوعی"),C("AI in Finance using Python","هوش مصنوعی در امور مالی با پایتون"),C("Python Programming","برنامه‌نویسی پایتون")]},
    {h:C("Common studies","دروس مشترک"),items:[C("Project Management","مدیریت پروژه"),C("Leadership","رهبری")]},
-   {h:C("Research and design","پژوهش و طراحی"),items:[C("Applied Research and Development Skills","مهارت‌های پژوهش و توسعهٔ کاربردی"),C("Digital Service Design","طراحی خدمات دیجیتال")]}
-  ]},
+   {h:C("Advanced professional studies","دروس تخصصی پیشرفته"),items:[C("Cloud Technologies","فناوری‌های ابری"),C("Applied Analytics and AI","تحلیل داده کاربردی و هوش مصنوعی"),C("Data Analytics and Optimization","تحلیل داده و بهینه‌سازی")]},
+   {h:C("Elective studies","دروس اختیاری"),items:[C("Digital Service Design","طراحی خدمات دیجیتال"),C("Python Programming","برنامه‌نویسی پایتون"),C("Introduction to Artificial Intelligence","مقدمه‌ای بر هوش مصنوعی"),C("AI in Finance using Python","هوش مصنوعی در امور مالی با پایتون"),C("Artificial Intelligence with Python","هوش مصنوعی با پایتون"),C("Introduction to AI Data Privacy, Security and Ethics","مقدمه‌ای بر حریم خصوصی، امنیت و اخلاق داده در هوش مصنوعی"),C("Introduction to Vibe Coding","مقدمه‌ای بر کدنویسی ویب"),C("Python and Data Analytics & Statistics","پایتون، تحلیل داده و آمار"),C("SQL and Relational Databases","SQL و پایگاه‌های داده رابطه‌ای")]},
+   {h:C("Master's thesis studies","دروس پایان‌نامه"),items:[C("Master's Thesis: Research Methodology","پایان‌نامه: روش‌شناسی پژوهش"),C("Thesis Writing Clinics","کلینیک‌های نگارش پایان‌نامه"),C("Applied Research and Development Skills","مهارت‌های پژوهش و توسعهٔ کاربردی"),C("Research Clinics","کلینیک‌های پژوهش")]}
+  ],
+  thesis:{h:C("Master's thesis, 30 ECTS","پایان‌نامهٔ کارشناسی ارشد، ۳۰ واحد ECTS"),t:C("Towards Safer Patient Preparation: A Design-Science Evaluation of an AI Health Assistant","به‌سوی آماده‌سازی ایمن‌تر بیمار: ارزیابی یک دستیار سلامت مبتنی بر هوش مصنوعی با روش پژوهش طراحی‌محور")}},
  {id:"hbm",tab:C("Health Business Management","مدیریت کسب‌وکار سلامت"),sub:C("Metropolia · 2024","متروپولیا · ۲۰۲۴"),
   sum:C("Master of Engineering, 60 ECTS, taught in English.","کارشناسی ارشد مهندسی، ۶۰ واحد ECTS، به زبان انگلیسی."),
   groups:[
@@ -826,8 +827,8 @@ const PROJ=[
  {c:"health",n:{en:"MedEnd — Safe-by-Design Clinical Intake Assistant",fa:"MedEnd — دستیار پذیرش بالینی با طراحی ایمن‌بنیاد"},
   f:{en:["Patient describes symptoms in their own words","Fixed rules screen for emergency and crisis language, with no model call","Patient text is fenced as data, so it cannot act as instructions","A language model structures the account into a clinical note","The note carries a non-diagnostic notice and goes to a clinician"],
      fa:["بیمار علائمش را با زبان خودش شرح می‌دهد","قواعد ثابت، زبان اورژانس و بحران را بدون فراخوانی مدل غربال می‌کنند","متن بیمار به‌عنوان داده حصارکشی می‌شود تا نتواند دستور عمل کند","مدل زبانی روایت را به یادداشت بالینی ساختارمند تبدیل می‌کند","یادداشت با هشدار غیرتشخیصی به دست پزشک می‌رسد"]},
-  b:{en:"An AI health assistant that turns a patient's own account of their symptoms into a structured note a clinician can act on. A deterministic server-side screen intercepts crisis and emergency language before any model call is made, and every AI surface carries a visible non-diagnostic disclaimer — safety is enforced in code, not in the prompt. The build covers hashed session tokens, CSRF and header hardening, GDPR export and erasure endpoints, prompt-injection fencing for all user data, and a safety probe suite that runs on every test pass. It is the subject of an ongoing MSc thesis at Metropolia University of Applied Sciences.",
-     fa:"دستیار سلامت مبتنی بر هوش مصنوعی که روایت خودِ بیمار از علائمش را به یادداشتی ساختارمند و قابل‌استفاده برای پزشک تبدیل می‌کند. یک لایهٔ غربال‌گر قطعی در سمت سرور، زبان بحران و اورژانس را پیش از هر تماس با مدل شناسایی و متوقف می‌کند و روی هر صفحهٔ هوش مصنوعی، سلب مسئولیت غیرتشخیصی دیده می‌شود؛ ایمنی در کد اعمال شده است، نه در پرامپت. این پروژه شامل توکن نشست هش‌شده، سخت‌سازی CSRF و هدرها، نقاط پایانی خروجی و حذف داده مطابق GDPR، حصارکشی دادهٔ کاربر در برابر تزریق پرامپت، و مجموعه آزمون ایمنی است که در هر اجرای تست بررسی می‌شود. موضوع پایان‌نامهٔ کارشناسی ارشد در حال انجام در دانشگاه علوم کاربردی متروپولیا."},
+  b:{en:"An AI health assistant that turns a patient's own account of their symptoms into a structured note a clinician can act on. A deterministic server-side screen intercepts crisis and emergency language before any model call is made, and every AI surface carries a visible non-diagnostic disclaimer — safety is enforced in code, not in the prompt. The build covers hashed session tokens, CSRF and header hardening, GDPR export and erasure endpoints, prompt-injection fencing for all user data, and a safety probe suite that runs on every test pass. It was the subject of my Master's thesis at Metropolia University of Applied Sciences, completed in December 2026.",
+     fa:"دستیار سلامت مبتنی بر هوش مصنوعی که روایت خودِ بیمار از علائمش را به یادداشتی ساختارمند و قابل‌استفاده برای پزشک تبدیل می‌کند. یک لایهٔ غربال‌گر قطعی در سمت سرور، زبان بحران و اورژانس را پیش از هر تماس با مدل شناسایی و متوقف می‌کند و روی هر صفحهٔ هوش مصنوعی، سلب مسئولیت غیرتشخیصی دیده می‌شود؛ ایمنی در کد اعمال شده است، نه در پرامپت. این پروژه شامل توکن نشست هش‌شده، سخت‌سازی CSRF و هدرها، نقاط پایانی خروجی و حذف داده مطابق GDPR، حصارکشی دادهٔ کاربر در برابر تزریق پرامپت، و مجموعه آزمون ایمنی است که در هر اجرای تست بررسی می‌شود. موضوع پایان‌نامهٔ کارشناسی ارشد من در دانشگاه علوم کاربردی متروپولیا بود که در دسامبر ۲۰۲۶ به پایان رسید."},
   s:"Next.js 14 · TypeScript · Prisma · Neon Postgres · OpenAI · Upstash Redis",
   k:{en:"Guardrails in code · Clinician handoff",fa:"گاردریل در کد · تحویل به پزشک"},
   l:"https://medend.vercel.app"},
@@ -1045,7 +1046,7 @@ const PUBS=[
   {t:"Intelligent Control of Type-1 Diabetes Based on the AMM Model Using Intelligent Approaches",v:"MSc thesis, Amirkabir University of Technology — Biomedical Engineering, Medical IT Management. Supervisor: Dr Shahram Tofighi; advisor: Dr Shirin Ayani. March 2015 · Persian"},
   {t:"A Comparison of Clinical Governance Pillars Before and After the Implementation of the Health Transformation Plan at Peymanieh Hospital, Jahrom",v:"MSc thesis, Amirkabir University of Technology — Biomedical Engineering, Medical IT Management. Supervisor & advisor: Dr Ahmad Shafaeizadeh. September 2015 · Persian"},
   {t:"Health Literacy and Self-care of Viewers: An Analysis of Contemporary Scientific Insights Shared on the Instagram Page of the Day System Research Centre",v:"MBA thesis, Metropolia University of Applied Sciences — Health Business Management, Helsinki. Instructor: Eija Metsälä, PhD. October 2024 · English"},
-  {t:"From Patient Story to Clinician-Ready Note: Design and Evaluation of MedEnd — a Safe-by-Design, Multi-Space AI Health Assistant",v:"MSc thesis proposal (in progress), Metropolia University of Applied Sciences — Smart Industry, Myyrmäki Campus. August 2026 · English",l:"https://medend.vercel.app"}
+  {t:"Towards Safer Patient Preparation: A Design-Science Evaluation of an AI Health Assistant",v:"MSc thesis, Metropolia University of Applied Sciences — Smart Industry, Myyrmäki Campus. December 2026 · English",l:"https://medend.vercel.app"}
  ]},
  {id:"prog",h:{en:"In progress / under review",fa:"در دست انجام / در حال داوری"},items:[
   {t:"The Relationship between Leadership Empowerment Behavior, Work Interaction and Turnover Intention in the University of Medical Sciences of Jahrom, Fars, Iran"},
@@ -1070,16 +1071,16 @@ const I18N={
   "nav.home":"خانه","nav.about":"نمای کلی","nav.approach":"رویکرد","nav.exp":"سوابق","nav.skills":"مهارت‌ها","nav.projects":"پروژه‌ها","nav.pubs":"انتشارات","nav.contact":"تماس",
   "hero.eyebrow":"هوش مصنوعی عامل‌محور · سلامت دیجیتال","hero.hello":"عبدالحسین","hero.first":"بنجامین","hero.last":"ایوبی","hero.role":"مهندس هوش مصنوعی عامل‌محور در حوزهٔ سلامت",
   "hero.lede":"عامل‌های هوش مصنوعی بالینی می‌سازم که اطلاعات را جمع، ساختارمند و تحویل می‌دهند؛ قواعد ایمنی در کد نوشته می‌شود و تصمیم نهایی با پزشک می‌ماند. این گاردریل‌ها حاصل ده سال کار در فناوری اطلاعات بیمارستانی و دارویی است.",
-  "hero.loc":"هلسینکی، فنلاند","hero.langs":"انگلیسی · فنلاندی · فارسی","hero.status":"کارشناسی ارشد صنعت هوشمند (در حال تحصیل)",
+  "hero.loc":"هلسینکی، فنلاند","hero.langs":"انگلیسی · فنلاندی · فارسی","hero.status":"کارشناسی ارشد مهندسی صنعت هوشمند · فارغ‌التحصیل دسامبر ۲۰۲۶",
   "hero.cta1":"امتحان دموی پذیرش","hero.cta2":"تماس بگیرید","hero.badge":"انتشار",
   "st.articles":"مقاله","st.conf":"کنفرانس","st.books":"کتاب","st.projects":"پروژه","st.cit":"ارجاع","st.reads":"بازدید",
   "k.profile":"نمای کلی","ab.h":"میان بخش بستری و مدل",
   "ab.p1":"سامانه‌های مبتنی بر مدل زبانی طراحی می‌کنم که در محیط سلامت دست به عمل می‌زنند: آنچه بیمار می‌نویسد را غربال می‌کنند، ساختار می‌دهند، زمینه را به خاطر می‌سپارند و به پزشک تحویل می‌دهند. قواعد ایمنی در کد قرار می‌گیرند تا بشود آزمایششان کرد، نه در پرامپت که بشود با حرف دورشان زد.",
-  "ab.p2":"بخش بالینی اول آمد. ده سال کار در فناوری اطلاعات بیمارستانی، دارویی و بالینی، پشتیبانی از سامانه‌های HIS/EHR و کسانی که با آن‌ها کار می‌کنند، به من نشان داد نرم‌افزار کجا با ایمنی بیمار تلاقی می‌کند. دارای مدرک مهندسی پزشکی و مدیریت کسب‌وکار سلامت؛ هم‌اکنون در حال گذراندن کارشناسی ارشد صنعت هوشمند.",
+  "ab.p2":"بخش بالینی اول آمد. ده سال کار در فناوری اطلاعات بیمارستانی، دارویی و بالینی، پشتیبانی از سامانه‌های HIS/EHR و کسانی که با آن‌ها کار می‌کنند، به من نشان داد نرم‌افزار کجا با ایمنی بیمار تلاقی می‌کند. دارای مدرک مهندسی پزشکی، مدیریت کسب‌وکار سلامت و کارشناسی ارشد مهندسی صنعت هوشمند که در دسامبر ۲۰۲۶ به پایان رسید.",
   "ab.p3":"در کنار کار اجرایی، کارنامه‌ای فعال در پژوهش: ۲۵ مقالهٔ داوری‌شده، ۱۰ مقالهٔ کنفرانس، ۲۵ کتاب و چهار پایان‌نامهٔ کارشناسی ارشد در حوزهٔ سامانه‌های کنترل زیست‌پزشکی، سامانه‌های اطلاعات سلامت و مطالعات سازمانی — در کنار ۲۳ پروژهٔ نرم‌افزاری که بیشترشان از ابتدا تا انتها ساخته شده‌اند.",
   "lg.en":"انگلیسی","lg.enl":"پیشرفته","lg.fi":"فنلاندی","lg.fil":"متوسط · در حد کار","lg.fa":"فارسی","lg.fal":"زبان مادری",
   "id.h":"شناسه و پروفایل‌ها","id.loc":"محل","id.locv":"هلسینکی، فنلاند","id.mail":"ایمیل","id.tel":"تلفن",
-  "now.h":"در حال حاضر","now.p":"در حال نگارش پایان‌نامهٔ کارشناسی ارشد دربارهٔ MedEnd، دستیار پذیرش بالینی با طراحی ایمن‌بنیاد که روایت خودِ بیمار از علائمش را به یادداشتی قابل‌استفاده برای پزشک تبدیل می‌کند.","k.exp":"سوابق کاری","ex.h":"ده سال، سه کشور، یک حوزه","ex.p":"فناوری اطلاعات بیمارستان، سامانه‌های دارویی و یک کسب‌وکار مستقل فناوری سلامت.",
+  "now.h":"تازه‌ترین","now.p":"در دسامبر ۲۰۲۶ با پایان‌نامهٔ کارشناسی ارشد دربارهٔ MedEnd فارغ‌التحصیل شدم؛ دستیار پذیرش بالینی با طراحی ایمن‌بنیاد که روایت خودِ بیمار از علائمش را به یادداشتی قابل‌استفاده برای پزشک تبدیل می‌کند.","k.exp":"سوابق کاری","ex.h":"ده سال، سه کشور، یک حوزه","ex.p":"فناوری اطلاعات بیمارستان، سامانه‌های دارویی و یک کسب‌وکار مستقل فناوری سلامت.",
   "k.edu":"تحصیلات","ed.h":"مهندسی، پزشکی، مدیریت","cw.h":"دروس گذرانده‌شده","cw.sub":"به تفکیک مقطع",
   "k.appr":"رویکرد","ap.h":"چطور برای سلامت و مراقبت، عامل هوشمند می‌سازم","ap.p":"در حوزهٔ سلامت، سختی کار این نیست که مدل را به عمل واداریم؛ این است که عمل آن‌قدر ایمن باشد که یک مرکز درمانی بتواند به آن اعتماد کند.",
   "pr1.h":"ایمنی در کد، نه در پرامپت","pr1.p":"زبان اورژانس و بحران پیش از فراخوانی هر مدلی با قواعد ثابت شناسایی می‌شود و این قواعد در هر بیلد آزمایش می‌شوند.",
